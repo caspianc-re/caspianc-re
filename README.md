@@ -6,4 +6,4 @@
 </p>
 
 </p>
-<p align="center">[ata](https://novak.atabook.org/)ㅤ [strawp](https://dispencer.straw.page)</p>
+<p align="center"> [ata](https://novak.atabook.org/) , [strawp](https://dispencer.straw.page)</p>
