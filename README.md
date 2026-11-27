@@ -1,3 +1,4 @@
 <p align="center">wip sorry im lazy</p>
 
-<img src="Bryan_Resident_Evil_(1).jpg" alt="Bryan from resident evil fanart">
+<img width="736" height="414" alt="Bryan Resident Evil (1)" src="https://github.com/user-attachments/assets/d6b63c81-b58c-4199-9bbc-72eecf92df10" />
+
