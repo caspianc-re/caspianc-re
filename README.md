@@ -1,1 +1,1 @@
-this is a wip sorry im lazy
+<p align="center">wip sorry im lazy</p>
