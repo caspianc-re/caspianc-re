@@ -7,3 +7,7 @@
 
 </p>
 <p align="center"> [ata](https://novak.atabook.org/) , [strawp](https://dispencer.straw.page)</p>
+
+
+<p align="center"><img width="1199" height="675" alt="image" src="https://github.com/user-attachments/assets/4f69959a-4646-4055-bae8-5b658f2449ba" />
+meow
